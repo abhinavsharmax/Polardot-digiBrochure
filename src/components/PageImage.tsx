@@ -44,7 +44,7 @@ export const PageImage: React.FC<PageImageProps> = ({ index }) => {
       )}
 
       <Image
-        src={`/images/${index + 1}.jpg`}
+        src={`/images/Artboard ${index + 1}.webp`}
         alt={`Page ${index + 1}`}
         fill
         className={`object-contain ${shouldTransition ? "transition-opacity duration-700 ease-in-out" : ""

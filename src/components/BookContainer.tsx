@@ -25,7 +25,7 @@ export const BookContainer: React.FC = () => {
   // Static configuration for pages could be moved outside or memoized with empty deps.
   // Since totalImages is constant 19, we can generate this once.
   const pages = useMemo(() => {
-    const totalImages = 19;
+    const totalImages = 24;
     const generatedPages = [];
 
     for (let i = 0; i < totalImages; i++) {
